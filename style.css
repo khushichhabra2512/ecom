@@ -1,0 +1,25 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f8f9fa;
+  }
+  
+  .navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+  }
+  
+  .card:hover {
+    transform: scale(1.02);
+    transition: 0.3s ease;
+  }
+  
+  footer {
+    background-color: #343a40;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  table th, table td {
+    vertical-align: middle;
+    text-align: center;
+  }
